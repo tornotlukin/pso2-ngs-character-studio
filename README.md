@@ -1,8 +1,10 @@
 # PSO2:NGS Character Studio
 
-A free Blender add-on. It imports your NGS character from its save, or starts a new one. You can then change the outfit, the accessories and the weapon, pose or animate the character, and export a figure or a 3D model.
+A free Blender add-on. It imports your NGS character from its save, or starts a new NGS or PSO2 (classic) character. You can then change the outfit, the accessories and the weapon, pose or animate the character, and export a figure or a 3D model.
 
 This is an unofficial fan project. SEGA did not make it, and has no part in it. The add-on uses the files of your own game, which must be on your computer. It only reads them.
+
+The present version is 0.9.1. It adds the clothes, CAST parts, skins, body paints and weapons of PSO2 (classic). See [CHANGELOG.md](CHANGELOG.md) for all changes, and for the steps to update.
 
 ## What You Need
 
@@ -27,7 +29,8 @@ This is an unofficial fan project. SEGA did not make it, and has no part in it. 
 
 ## Limits of Version 0.9
 
-- The studio is for NGS characters. It has no full support for PSO2 (classic) characters and items.
+- PSO2 (classic) items load, but we did not compare all of them with the game. A PSO2 skin or body paint shows only on a PSO2 body.
+- The studio reads only the saves of the present game version.
 - The print model works, but it is not refined. No printer has tested it. Examine the files in a slicer before you print.
 - We tested the studio on one computer, with the North American version of the game.
 
