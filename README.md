@@ -4,14 +4,14 @@ A free Blender add-on for the characters of PSO2:NGS and PSO2 (classic). Import 
 
 This is an unofficial fan project. SEGA did not make it, and has no part in it. The add-on uses the files of your own game, which must be on your computer. It only reads them.
 
-**Present version: 0.9.1** | [Download the zip](https://github.com/tornotlukin/pso2-ngs-character-studio/raw/main/pso2_character_studio-0.9.1.zip) | [See the changes](CHANGELOG.md)
+**Present version: 0.9.2** | [Download the zip](https://github.com/tornotlukin/pso2-ngs-character-studio/raw/main/pso2_character_studio-0.9.2.zip) | [See the changes](CHANGELOG.md)
 
-## New in Version 0.9.1
+## New in Version 0.9.2
 
-- PSO2 (classic) clothes, CAST parts, skins, body paints and 4,638 weapons.
-- The buttons **New NGS** and **New PSO2**, for a Human, a Newman, a Deuman or a CAST.
-- Outfits that mix the items of the two games.
-- A faster browser with a loading bar.
+- **Export Animation**: save an animation or a full scene as a Blender file and as a GLB with bones.
+- **Weapon Sheathed**: each animation of a scene can have the weapon in the hands or sheathed.
+- Corrected: a new weapon or new hair made the animation slower.
+- Corrected: some logos on outfits were blurry in an exported GLB.
 
 ## What It Does
 
@@ -19,7 +19,8 @@ This is an unofficial fan project. SEGA did not make it, and has no part in it. 
 - **Outfit**: change the clothes, the CAST parts, the hair, the skin, the paints and the accessories. A browser shows the icons of the game. You can move, turn and scale each accessory.
 - **Two games**: ◆ is an NGS item and ◇ is a PSO2 item. You can use them together, and the browser has a filter for each game.
 - **Weapon**: put a weapon in the hands, or sheathe it on the back or the hip. You can change its position and its glow.
-- **Animation**: use the weapon motions, the emotes and the hand poses of the game. Join animations in a scene, and set the eyes and the mouth.
+- **Animation**: use the weapon motions, the emotes and the hand poses of the game. Join animations in a scene, and set the eyes, the mouth and the place of the weapon for each one.
+- **Animated model**: export the animation or the scene as a Blender file and as a GLB with bones.
 - **Hanging parts**: let scarves, capes, skirts and long hair drop, or move with the animation and the wind.
 - **Light**: select a light for the character, such as the light of the salon.
 - **3D model**: export the posed character with its colors and UVs as a GLB file.
@@ -64,6 +65,21 @@ Your folders and your weapon placements stay.
 5. In **Export Pose**, type a name and export the pose. The posed model opens in the same window. Your character file does not change.
 6. In the posed model, export the 3D model (GLB), or make the print model.
 
+## Make an Animated Scene
+
+1. In **Animation**, select a motion or an emote and load it.
+2. In **Animated Scene**, click **Add This Animation**.
+3. Do steps 1 and 2 again for each animation that you want.
+4. Select an animation in the list. Set its start (**Blend** or **Cut**), its repeats and its face.
+5. If the weapon must be on the back or the hip in this animation, select **Weapon Sheathed**.
+6. Click **Show Scene**, and play the scene.
+7. In **Export Animation**, type a name and click **Export Animation**.
+8. Click **Open Folder** to see the two files.
+
+Use the GLB in other 3D programs. Use the Blender file if you want to change the keyframes, because it is an exact copy.
+
+## The Browser
+
 The first time that you open a page of the browser, the studio copies its icons from your game. The next time, the page opens faster.
 
 ## Limits of Version 0.9
@@ -73,6 +89,7 @@ The first time that you open a page of the browser, the studio copies its icons 
 - We did not compare all PSO2 items with the game. The metal of PSO2 weapons looks darker than in the game.
 - PSO2 skins and body paints show only on a PSO2 body. Innerwear shows only on a body of its own game.
 - The fingers of a PSO2 body do not move.
+- Animations play in place. An animated GLB is very near to the character in Blender, but it is not exact.
 - The print model works, but it is not refined. No printer has tested it. Examine the files in a slicer before you print.
 
 [CHANGELOG.md](CHANGELOG.md) has the full list of the known limits.
